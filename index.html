@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BR Restaurant – Order Online</title>
+    <link rel="stylesheet" href="clint.css"/>
+    <link rel="stylesheet" href="script.js">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <header>
+        <div class="logo"><i class="fas fa-utensils"></i> BRfood</div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#" id="loginBtn">Login</a></li>
+                <li><a href="#" id="cartBtn"><i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span></a></li>
+                <li><a href="#contact" class="btn-book">Book a Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Enjoy Our Delicious Meal</h1>
+            <p>We serve fresh and tasty food made with love. Come and experience a delightful dining atmosphere with us.
+            </p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                alt="Meal">
+        </div>
+        <!-- <div class="watermark">Azhan Ali</div> -->
+    </section>
+
+    <section class="features">
+        <div class="feature-card"><i class="fas fa-user-chef"></i>
+            <h3>Master Chef</h3>
+            <p>Our master chefs craft delicious dishes with passion and skill.</p>
+        </div>
+        <div class="feature-card"><i class="fas fa-utensils"></i>
+            <h3>Quality Food</h3>
+            <p>We use only fresh and high-quality ingredients.</p>
+        </div>
+        <div class="feature-card"><i class="fas fa-shopping-cart"></i>
+            <h3>Online Order</h3>
+            <p>Order your favorite meals online with ease.</p>
+        </div>
+        <div class="feature-card"><i class="fas fa-clock"></i>
+            <h3>24/7 Services</h3>
+            <p>Our dedicated team is available 24/7.</p>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-images">
+            <img src="https://images.unsplash.com/photo-1517248135467-2c7ed3ab7229?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="">
+            <img src="https://images.unsplash.com/photo-1567620908046-28b7f2d49b7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e967802c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="">
+            <img src="https://images.unsplash.com/photo-1565299543923-38f94a0b6e0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                alt="">
+        </div>
+        <div class="about-content">
+            <h2>About Us</h2>
+            <h3>Welcome to My Restaurant</h3>
+            <p>Welcome to our restaurant, where taste meets passion! We serve the best dishes prepared by master chefs,
+                using the freshest ingredients and authentic recipes to satisfy every craving.</p>
+            <div class="stats">
+                <div><strong>12</strong> Years of Experience</div>
+                <div><strong>39</strong> Popular Chefs</div>
+            </div>
+            <a href="#menu" class="btn">View Menu</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card"><i class="fas fa-concierge-bell"></i>
+                <h3>Dine-In</h3>
+                <p>Warm, family-friendly atmosphere with top-notch service.</p>
+            </div>
+            <div class="service-card"><i class="fas fa-shopping-bag"></i>
+                <h3>Takeaway</h3>
+                <p>Fresh, quick, and packed perfectly for home.</p>
+            </div>
+            <div class="service-card"><i class="fas fa-truck"></i>
+                <h3>Delivery</h3>
+                <p>Fast and safe food delivery to your doorstep.</p>
+            </div>
+            <div class="service-card"><i class="fas fa-birthday-cake"></i>
+                <h3>Event Catering</h3>
+                <p>Customized menus to make your gatherings memorable.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+        <h2>Our Menu</h2>
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-category="fastfood">Fast Food</button>
+            <button class="tab-btn" data-category="chinese">Chinese</button>
+            <button class="tab-btn" data-category="desi">Desi Food</button>
+        </div>
+
+        <div id="menu-cards" class="menu-cards">
+            <div class="menu-card" data-category="fastfood">
+                <img src="Classic Burger.webp" alt="">
+                <h3>Classic Burger</h3>
+                <p>Juicy beef patty with cheese & veggies</p>
+                <div class="price-cart"><span>Rs 450</span><button class="add-cart" data-name="Classic Burger"
+                        data-price="450">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="fastfood">
+                <img src="Grilled Sandwich.webp" alt="Sandwich">
+                <h3>Grilled Sandwich</h3>
+                <p>Crispy bread with chicken & mayo</p>
+                <div class="price-cart"><span>Rs 380</span><button class="add-cart" data-name="Grilled Sandwich"
+                        data-price="380">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="fastfood">
+                <img src="Margherita Pizza.webp" alt="">
+                <h3>Margherita Pizza</h3>
+                <p>Fresh mozzarella & tomato sauce</p>
+                <div class="price-cart"><span>Rs 850</span><button class="add-cart" data-name="Margherita Pizza"
+                        data-price="850">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="fastfood">
+                <img src="Chicken Tikka.webp" alt="">
+                <h3>Chicken Tikka</h3>
+                <p>Spicy grilled chicken skewers</p>
+                <div class="price-cart"><span>Rs 650</span><button class="add-cart" data-name="Chicken Tikka"
+                        data-price="650">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="fastfood">
+                <img src="Crispy Fries.webp" alt="">
+                <h3>Crispy Fries</h3>
+                <p>Golden fried perfection</p>
+                <div class="price-cart"><span>Rs 200</span><button class="add-cart" data-name="Crispy Fries"
+                        data-price="200">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="fastfood">
+                <img src="shwarma..webp" alt="">
+                <h3>Shawarma Wrap</h3>
+                <p>Loaded with sauces & meat</p>
+                <div class="price-cart"><span>Rs 420</span><button class="add-cart" data-name="Shawarma Wrap"
+                        data-price="420">Order</button></div>
+            </div>
+
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Noodles.webp" alt="">
+                <h3>Noodles</h3>
+                <p>Stir-fried with fresh vegetables</p>
+                <div class="price-cart"><span>Rs 520</span><button class="add-cart" data-name="Hakka Noodles"
+                        data-price="520">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Chicken Manchurian.webp" alt="">
+                <h3>Chicken Manchurian</h3>
+                <p>Sweet & spicy gravy</p>
+                <div class="price-cart"><span>Rs 680</span><button class="add-cart" data-name="Chicken Manchurian"
+                        data-price="680">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Schezwan Fried Rice.webp" alt="">
+                <h3>Schezwan Fried Rice</h3>
+                <p>Spicy & flavorful</p>
+                <div class="price-cart"><span>Rs 580</span><button class="add-cart" data-name="Schezwan Fried Rice"
+                        data-price="580">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Hot & Sour soup.webp" alt="">
+                <h3>Hot & Sour Soup</h3>
+                <p>Classic Chinese soup</p>
+                <div class="price-cart"><span>Rs 350</span><button class="add-cart" data-name="Hot & Sour Soup"
+                        data-price="350">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Veg Spring roll.webp" alt="">
+                <h3>Veg Spring Roll</h3>
+                <p>Crispy & delicious</p>
+                <div class="price-cart"><span>Rs 300</span><button class="add-cart" data-name="Veg Spring Roll"
+                        data-price="300">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="chinese" style="display:none;">
+                <img src="Chowmein.webp" alt="">
+                <h3>Chicken Chowmein</h3>
+                <p>Loaded with chicken</p>
+                <div class="price-cart"><span>Rs 620</span><button class="add-cart" data-name="Chicken Chowmein"
+                        data-price="620">Order</button></div>
+            </div>
+
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="beef paya.webp" alt="">
+                <h3>Beef Paya</h3>
+                <p>Rich & flavorful broth</p>
+                <div class="price-cart"><span>Rs 750</span><button class="add-cart" data-name="Beef Paya"
+                        data-price="750">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="nihari.webp" alt="">
+                <h3>Mutton Nehari</h3>
+                <p>Slow-cooked perfection</p>
+                <div class="price-cart"><span>Rs 950</span><button class="add-cart" data-name="Mutton Nehari"
+                        data-price="950">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="kharhayi.webp" alt="">
+                <h3>Chicken Karahi</h3>
+                <p>Spicy & aromatic</p>
+                <div class="price-cart"><span>Rs 850</span><button class="add-cart" data-name="Chicken Karahi"
+                        data-price="850">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="baryani.webp" alt="">
+                <h3>Chicken Biryani</h3>
+                <p>Fragrant rice & spices</p>
+                <div class="price-cart"><span>Rs 680</span><button class="add-cart" data-name="Chicken Biryani"
+                        data-price="680">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="haleem.webp" alt="">
+                <h3>Beef Haleem</h3>
+                <p>Thick & creamy</p>
+                <div class="price-cart"><span>Rs 720</span><button class="add-cart" data-name="Beef Haleem"
+                        data-price="720">Order</button></div>
+            </div>
+            <div class="menu-card" data-category="desi" style="display:none;">
+                <img src="korma.webp" alt="">
+                <h3>Chicken Korma</h3>
+                <p>Mild & creamy curry</p>
+                <div class="price-cart"><span>Rs 780</span><button class="add-cart" data-name="Chicken Korma"
+                        data-price="780">Order</button></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-image">
+                   </div>
+            <div class="contact-form">
+                <h2>Get in Touch</h2>
+                <form id="contactForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="First Name" required />
+                        <input type="text" placeholder="Last Name" required />
+                    </div>
+                    <input type="email" placeholder="Email" required />
+                    <input type="tel" placeholder="Phone Number" required />
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="feedback-section">
+            <h2>Rate Your Experience</h2>
+            <div class="feedback-grid">
+                <div class="feedback-item">
+                    <p>How was the food quality?</p>
+                    <div class="rating"><button data-value="bad">Bad</button><button
+                            data-value="good">Good</button><button data-value="excellent">Excellent</button></div>
+                </div>
+                <div class="feedback-item">
+                    <p>How was the service?</p>
+                    <div class="rating"><button data-value="bad">Bad</button><button
+                            data-value="good">Good</button><button data-value="excellent">Excellent</button></div>
+                </div>
+                <div class="feedback-item">
+                    <p>Was the ambiance good?</p>
+                    <div class="rating"><button data-value="bad">Bad</button><button
+                            data-value="good">Good</button><button data-value="excellent">Excellent</button></div>
+                </div>
+                <div class="feedback-item">
+                    <p>Value for money?</p>
+                    <div class="rating"><button data-value="bad">Bad</button><button
+                            data-value="good">Good</button><button data-value="excellent">Excellent</button></div>
+                </div>
+                <div class="feedback-item">
+                    <p>Would you visit again?</p>
+                    <div class="rating"><button data-value="no">No</button><button
+                            data-value="maybe">Maybe</button><button data-value="yes">Yes</button></div>
+                </div>
+            </div>
+            <button id="submitFeedback" class="btn">Submit Feedback</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+           <img src="images/restaurant.png" alt="">
+            <div class="footer-info">
+                <p>NawabShah , Sindh , Pakistan</p>
+                <div class="social"><a href="#"><i class="fab fa-facebook"></i></a><a href="#"><i
+                            class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div>
+                <h3>My Restaurant</h3>
+                <p>Serving delicious meals with love and passion.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Us</h3>
+                <!-- <p>Email: narestaurant@gmail.com</p> -->
+                <p>Phone: +92 321 220090</p>
+                <p>Address: opposite bank Al habib, near rajput dairy isarpura Nawabshah</p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2025 BRfood. All rights reserved.</p>
+            <!-- <p class="tiktok">azhanaligujjar90@gmail.com</p> -->
+        </div>
+    </footer>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Login</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required />
+                <input type="password" placeholder="Password" required />
+                <button type="submit" class="btn">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="showSignup">Sign Up</a></p>
+        </div>
+    </div>
+
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Sign Up</h2>
+            <form id="signupForm">
+                <input type="text" placeholder="Full Name" required />
+                <input type="email" placeholder="Email" required />
+                <input type="password" placeholder="Password" required />
+                <button type="submit" class="btn">Sign Up</button>
+            </form>
+            <p>Already have an account? <a href="#" id="showLogin">Login</a></p>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Your Cart</h2>
+            <div id="cartItems"></div>
+            <div id="cartTotal">Total: Rs 0</div>
+            <button id="checkoutBtn" class="btn">Proceed to Payment</button>
+        </div>
+    </div>
+
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">×</span>
+            <h2>Payment & Delivery</h2>
+            <form id="paymentForm">
+                <input type="text" placeholder="Card Number" required />
+                <input type="text" placeholder="Expiry (MM/YY)" required />
+                <input type="text" placeholder="CVV" required />
+                <input type="text" placeholder="Full Name on Card" required />
+                <textarea placeholder="Delivery Address" required></textarea>
+                <button type="submit" class="btn">Pay & Order</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="successMsg" class="success-msg"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
